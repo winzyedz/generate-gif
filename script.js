@@ -171,7 +171,7 @@ function createGif() {
 
     const gif = new GIF({
         workers: 2, 
-        quality: 10,
+        quality: 50,
         width: canvas.width,
         height: canvas.height,
         workerScript: 'gif.worker.js' 
@@ -289,3 +289,4 @@ function initializeApp() {
 // 5. เรียกใช้ฟังก์ชันหลักเมื่อ DOM พร้อม
 
 window.addEventListener('DOMContentLoaded', initializeApp);
+
