@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WNZY X GIF DISCORD</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <script src="gif.js"></script> 
+</head>
+<body>
+
+    <div class="container">
+        <h1>WNZY X GIF DISCORD</h1>
+        
+        <div class="controls">
+            
+            <div>
+                <label for="username">ชื่อผู้ใช้ (ชื่อที่แสดง เช่น : WINZYEDZ):</label>
+                <input type="text" id="username" value="" maxlength="32">
+            </div>
+            
+            <div>
+                <label for="discord-id">ชื่อไอดีผู้ใช้ (เช่น : winzyedz85):</label>
+                <input type="text" id="discord-id" value="" maxlength="32">
+            </div>
+            <div>
+                <label for="profile-pic-file">รูปโปรไฟล์ (อัปโหลดจากเครื่อง):</label>
+                <input type="file" id="profile-pic-file" accept="image/*">
+            </div>
+
+            <div>
+                <label for="message">ข้อความที่ต้องการส่ง:</label>
+                <input type="text" id="message" value="" maxlength="100">
+            </div>
+            
+            <div>
+                <label for="timestamp">เวลา (DD/MM/YYYY HH:MM):</label>
+                <input type="text" id="timestamp" value="">
+            </div>
+            
+            <button id="generate-btn" disabled>กดปุ่มนี้เพื่อสร้าง GIF</button>
+        </div>
+
+        <hr>
+
+        <h2>ผลลัพธ์:</h2>
+        <img id="result-gif" src="" alt="GIF ที่มึงสร้าง" style="max-width: 100%; border: 1px solid #555;">
+    </div>
+    
+    <canvas id="gif-canvas" width="1080" height="1080" style="display: none;"></canvas>
+
+    <script src="script.js"></script> 
+</body>
+</html>
+<footer>
+        <p class="copyright">© 2025 WNZY PROJECT BY WINZYEDZ</p>
+    </footer>
+
+    <canvas id="gif-canvas" width="1080" height="1080" style="display: none;"></canvas>
+    <script src="script.js"></script> 
+</body>
+</html>
