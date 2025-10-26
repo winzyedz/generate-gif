@@ -14,7 +14,7 @@ discordBgImg.src = 'discord_bg.jpg';
 
 // ค่าคงที่ของแอนิเมชัน
 const DURATION = 3015;
-const FPS = 60;
+const FPS = 15;
 const FRAME_COUNT = Math.ceil((DURATION / 1000) * FPS);
 const FRAME_DELAY = 1000 / FPS; 
 const BG_COLOR = '#1c1d22'; 
@@ -287,4 +287,5 @@ function initializeApp() {
 }
 
 // 5. เรียกใช้ฟังก์ชันหลักเมื่อ DOM พร้อม
+
 window.addEventListener('DOMContentLoaded', initializeApp);
